@@ -3,9 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37411.7 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Val.Domain", "Val.Domain", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Val.Domain", "Val.Domain\Val.Domain\Val.Domain.csproj", "{D6D48899-B5AA-4396-AAA1-008F5D0C17B4}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{DD935772-70EE-4DF2-8B81-3750FAD215BB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Val.Domain", "Val.Domain", "{CB821B0C-35B0-4BC0-A868-6D666B4BC762}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Val.Domain", "src\Val.Domain\Val.Domain\Val.Domain.csproj", "{04BB82BE-2A9B-4F98-B1F8-0F942128F488}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -13,16 +17,17 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{D6D48899-B5AA-4396-AAA1-008F5D0C17B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D6D48899-B5AA-4396-AAA1-008F5D0C17B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D6D48899-B5AA-4396-AAA1-008F5D0C17B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D6D48899-B5AA-4396-AAA1-008F5D0C17B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04BB82BE-2A9B-4F98-B1F8-0F942128F488}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04BB82BE-2A9B-4F98-B1F8-0F942128F488}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04BB82BE-2A9B-4F98-B1F8-0F942128F488}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04BB82BE-2A9B-4F98-B1F8-0F942128F488}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{D6D48899-B5AA-4396-AAA1-008F5D0C17B4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CB821B0C-35B0-4BC0-A868-6D666B4BC762} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{04BB82BE-2A9B-4F98-B1F8-0F942128F488} = {CB821B0C-35B0-4BC0-A868-6D666B4BC762}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DB94E59D-CA38-428E-B07B-4C23F96F39A9}
